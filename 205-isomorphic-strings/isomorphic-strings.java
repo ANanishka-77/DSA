@@ -12,13 +12,13 @@ class Solution {
             int i1=curr1;
             int i2=curr2;
 
-            if(freq1[i1]!=freq2[i2])
+            if(freq1[curr1]!=freq2[curr2])
             {
                 return false;
             }
 
-            freq1[i1]=i+1;
-            freq2[i2]=i+1;
+            freq1[curr1]=i+1;
+            freq2[curr2]=i+1;
         }
         return true;
     }
